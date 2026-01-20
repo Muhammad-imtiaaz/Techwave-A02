@@ -1,0 +1,413 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+}
+.nav-container{
+    background-color: #1A0B2E;
+    display: flex;
+    padding:  16px 200px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-logo img{
+    width: 120px;
+    cursor: pointer;
+}
+
+/* different way to add a logo by text */
+
+/* .nav-logo h1{
+    color: white;
+    font-size: 42px;
+}
+.nav-logo h1 span{
+    background: linear-gradient(#ff0000, #ae00ff, #2bff00);
+    background-clip: text;
+    color: transparent;
+} */
+
+.nav-item{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+
+}
+.nav-item li{
+    text-align: center;
+}
+.nav-item li a{
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 16px;
+    color: white;
+}
+.nav-item li a:hover{
+    color: rgb(255, 55, 255);
+    font-size: 17px;
+}
+
+.nav-action{
+    padding: 8px 18px;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    border: none;
+    border-radius: 35px;
+    font-weight: 400;
+    animation: btnanim 2s ease-in infinite;
+    box-shadow: 0px 0px 2px 2px rgb(199, 199, 199);
+    cursor: pointer;
+}
+@keyframes btnanim {
+  0% { background-color: #abbeab; }
+  50% { background-color: #2033e07c; }
+  100% { background-color: #e42c2cb0; }
+}
+
+
+/* .hero-container{
+    background: url(/assets/hero-bg.png);
+    min-height: 760px;
+    background-position: center;
+    background-repeat: repeat;
+    padding: 101px 525px;
+}
+.hero-box{
+    background-color: #fff27a18;
+    border-radius: 12px;
+    padding: 24px;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+/* hero section */
+.hero-container{
+    background: url(/assets/hero-bg.png);
+    background-position: center;
+    background-repeat: repeat;
+}
+.hero-box{
+    height: 558px; 
+    width: 550px;
+    display: block;
+    justify-items: center;
+    margin: 0 auto;
+    padding: 120px;
+}
+
+/* hero-logo */
+.hero-logo{
+    background: url(/assets/hero-circle.png);
+    background-repeat: no-repeat;
+    height: 350px;
+    width: 350px;
+    position: relative;
+}
+.h-logo{
+    position: absolute;
+    top: 80px;
+    left: 115px;
+}
+
+/* hero conetnt */
+.hero-content{
+    text-align: center;
+    margin-top: 40px;
+}
+.hero-content h1{
+    color: rgb(255, 255, 255);
+    font-size: 3rem;
+    
+}
+.hero-content p{
+    color: rgb(180, 230, 250);
+    font-size: 16px;
+    margin-top: 16px;
+}
+.hero-btn{
+    display: flex;
+    gap: 20px;
+    margin-top: 16px;
+    align-items: center;
+    justify-content: center;
+}
+.btnhero1{
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    background: linear-gradient(45deg, #fc5000, #ff0077,#6200ff);
+    padding: 8px 14px;
+    border-radius: 24px;
+}
+.btnhero2{
+    color: rgb(0, 255, 13);
+    font-size: 18px;
+    border: 1px solid #3bfd00;
+    padding: 8px 14px;
+    border-radius: 24px;
+}
+.btnhero1 a{
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);
+}
+.btnhero2 a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 24px;
+    font-weight: 500;
+    color: #35ff35;
+}
+
+/* about section */
+.ab-container{
+    background-color: #1A0B2E;
+    padding: 50px 200px;
+}
+.ab-content{
+    color: white;
+    text-align: center;
+}
+.ab-content p{
+    margin-top: 16px;
+}
+.ab-item{
+    display: flex;
+    gap: 80px;
+    text-align: center;
+    margin-top: 40px;
+    align-items: center;
+    justify-content: center;
+}
+.ab h1{
+    color: #00c54c;
+    font-size: 48px;
+}
+.ab p{
+    color: #ffffff;
+    font-size: 16px;
+    margin-top: 16px;
+    text-transform: uppercase;
+}
+.ab-gap{
+    margin-top: 40px;
+}
+
+/* choose why */
+.ch-container{
+    background-color: #1A0B2E;
+    padding: 120px 200px;
+}
+
+.ch-th h1{
+    font-size: 48px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.ch-box{
+    display: grid;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.11);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 28px;
+}
+.ch-item1{
+    background-color: #351165;
+    grid-column: span 1;
+    grid-row: span 2;
+    padding: 40px;
+    border-radius: 35px;
+}
+
+.ch-item2{
+    background-color: #351165;
+    grid-column: span 2;
+    grid-row: span 1;
+    padding: 40px;
+    border-radius: 35px;
+}
+
+.ch-item3{
+    background-color: #351165;
+    grid-column: span 2;
+    grid-row: span 1;
+    padding: 40px;
+    border-radius: 35px;
+}
+
+.ch-item4{
+    background-color: #351165;
+    grid-column: span 2;
+    grid-row: span 1;
+    padding: 40px;
+    border-radius: 35px;
+}
+
+.ch-item5{
+    background-color: #351165;
+    grid-column: span 1;
+    grid-row: span 1;
+    padding: 40px;
+    border-radius: 35px;
+}
+
+.ch1{
+    margin-top: 16px;
+    color: white;
+}
+.chp{
+    margin-top: 16px;
+    color: white;
+}
+.chi{
+    width: 60px;
+}
+
+/* featured section */
+
+.feature-c{
+    background-color: #1A0B2E;
+    padding: 120px 200px;
+}
+.feh{
+    color: white;
+    font-size: 48px;
+    text-align: center;
+}
+.card-cont{
+    margin-top: 40px;
+    display: flex;
+    gap: 30px;
+    
+}
+.card{
+    text-align: center;
+    background-color: rgba(0, 238, 255, 0.212);
+    border: 1px solid rgb(192, 192, 192);
+    border-radius: 12px;
+    box-shadow: 1px 1px 6px rgb(255, 255, 255);
+}
+
+.card-con{
+    padding: 24px;
+    text-align: left;
+}
+.card-con h1{
+    font-size: 24px;
+    color: white;
+    margin-top: 24px;
+}
+.card-con p{
+    font-size: 16px;
+    color: white;
+    margin-top: 12px;
+}
+.card-time{
+    margin-top: 12px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    text-align: center;
+}
+.card-time p{
+    margin-left: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #00ff73;
+}
+
+.meetbox{
+    margin-top: 120px;
+}
+.meetbox h1{
+    color: white;
+    text-align: center;
+    font-size: 48px;
+}
+
+.h-box{
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    padding: 40px;
+    background-color: rgba(105, 105, 105, 0.219);
+    border-radius: 12px;
+}
+.host img{
+    width: 200px;
+}
+
+/* details */
+.host-bio{
+    margin-left: 24px;
+}
+.host-bio h1{
+    text-align: left;
+    font-size: 24px;
+}
+.host-bio p{
+    margin-top: 16px;
+    color: white;
+    font-size: 16px;
+}
+.h-link{
+    margin-top: 16px;
+}
+
+.h-link a img{
+    border: 1px solid rgba(112, 112, 112, 0.849);
+    border-radius: 12px;
+    padding: 14px;
+    width: 24px;
+    margin-right: 6px;
+}
+.h-link a img:hover{
+    border: 1px solid rgba(19, 115, 240, 0.932);
+}
+
+
+/* footer section */
+.f-cn{
+    background: url(/assets/footer-bg.png);
+    background-position: center;
+    padding: 120px;
+    text-align: center;
+}
+.f-cr p{
+    color: white;
+    margin-top: 32px;
+    font-size: 16px;
+}
+.f-sc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 32px;
+}
+.f-item{
+    margin-right: 40px;
+}
+.f-item img{
+    width: 20px;
+}
+.f-item  a{
+    text-align: center;
+    align-items: center;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
