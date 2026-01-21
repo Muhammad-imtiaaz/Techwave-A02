@@ -65,7 +65,6 @@
   100% { background-color: #e42c2cb0; }
 }
 
-
 /* .hero-container{
     background: url(/assets/hero-bg.png);
     min-height: 760px;
@@ -480,14 +479,6 @@
         height: 120px;
         z-index: 1;
     }
-
-     .nav-container, .nav-item .nav-logo {
-        flex-direction: column;
-    }
-    .nav-action{
-        margin-top: 20px;
-    }
-
     .meetbox h1{
         font-size: 36px;
     }
@@ -498,5 +489,23 @@
     .card-cont{
         padding: 40px;
     }
+
+    .nav-container, .nav-item{
+        flex-direction: column;
+    }
+    .nav-action{
+        visibility: hidden;
+    }
+    .nav-item{
+        margin-top: 20px;
+        flex-direction: row;
+        background-color: #5c5c5c59;
+        padding: 10px 40px;
+        border-radius: 25px;
+    }
+    .nav-item li a{
+        font-size: 20px;
+    }
+  
 }
 
