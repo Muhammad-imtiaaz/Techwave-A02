@@ -285,10 +285,9 @@
     text-align: center;
 }
 .card-cont{
-    margin-top: 40px;
     display: flex;
     gap: 30px;
-    
+    margin-top: 40px;
 }
 .card{
     text-align: center;
@@ -409,5 +408,95 @@
 }
 
 
+/* responsive */
+@media screen and (max-width: 576px) {
+   
+    .fcn-logo{
+        width: 200px;
+    }
+    .f-sc{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .f-item{
+        margin: 0 auto;
+        padding: 5px;
+    }
+    .f-cr{
+        font-size: 14px;
+    }
+    .f-cn{
+        padding: 70px;
+    }
+    .ch-box{
+        grid-template-columns: repeat(1, 1fr);
+    }  
+    .ch-item1{
+        grid-row: span 1;
+    }
+    .ch-container{
+        padding: 20px;
+    }
+    .ch-th h1{
+        font-size: 36px;
+        padding-top: 20px;
+    }
+    .card-cont{
+        flex-direction: column;
+    }
+    .feature-c{
+        padding: 10px;
+    }
+    .h-box{
+        flex-direction: column;
+    }
+    .ab-container{
+        padding: 40px;
+    }
+    .ab-item{
+        flex-direction: column;
+        
+    }
 
+
+    .hero-box{
+        padding: 20px;
+        width: fit-content;
+    }
+    .hero-container{
+        background-size: cover;
+    }
+    .hero-logo{
+        width: 250px;
+        height: 250px;
+        background-size: cover;
+        background-position: center;
+        filter: grayscale(45%);
+        
+    }
+    .h-logo{
+        top: 25%;
+        left: 35%;
+        height: 120px;
+        z-index: 1;
+    }
+
+     .nav-container, .nav-item .nav-logo {
+        flex-direction: column;
+    }
+    .nav-action{
+        margin-top: 20px;
+    }
+
+    .meetbox h1{
+        font-size: 36px;
+    }
+    .feh{
+        font-size: 36px;
+        margin-top: 20px;
+    }
+    .card-cont{
+        padding: 40px;
+    }
+}
 
